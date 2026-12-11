@@ -27,7 +27,7 @@ Collecte, nettoyage et visualisation d'annonces de voitures au Sénégal, avec u
 - **Gaaraas** : marque, modèle, année, prix, kilométrage, boîte de vitesses, région de vente.
 
 ## Limites
-- **Dakar-Auto** : 1000 pages scrapées avec Selenium (environ 20 000 annonces) sur environ 2780 pages du site, en raison de limites techniques.
+- **Dakar-Auto** : 100 pages scrapées avec Selenium (environ 2000 annonces) sur environ 2780 pages du site, en raison de limites techniques.
 - **Gaaraas** : seules 13 pages contiennent des annonces (245 voitures) ; les pages suivantes sont vides.
 - Le scraping Selenium depuis l'application déployée peut être limité par l'environnement du serveur.
 
